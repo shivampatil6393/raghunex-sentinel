@@ -1,0 +1,13 @@
+{
+  "agents": {
+    "defaults": {
+      "sandbox": {"mode":"all","backend":"openshell","scope":"session","workspaceAccess":"rw"}
+    }
+  },
+  "plugins": {
+    "entries": {
+      "openshell": {"enabled":true,"config":{"from":"openclaw","mode":"mirror","autoProviders":false}}
+    }
+  },
+  "tools":{"elevated":{"enabled":false},"allow":["read","write","exec","process"]}
+}

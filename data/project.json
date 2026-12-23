@@ -1,0 +1,12 @@
+{
+  "project": "Nexora AI (synthetic demo)",
+  "week": "2026-12-14 to 2026-12-20",
+  "items": [
+    {"id":"DEV-101","kind":"feature","state":"done","severity":"low","title":"Streaming response endpoint","evidence":"Integration test passed in the mock CI log."},
+    {"id":"DEV-102","kind":"bug","state":"open","severity":"critical","title":"Session history lost after reconnect","evidence":"Mock regression test failed; reproduction attached to ticket."},
+    {"id":"DEV-103","kind":"bug","state":"open","severity":"high","title":"Voice playback stops on interruption","evidence":"Mock audio integration test failed."},
+    {"id":"DEV-104","kind":"feature","state":"planned","severity":"medium","title":"File attachment preview","evidence":"Design note only; implementation not started."},
+    {"id":"DEV-105","kind":"task","state":"done","severity":"low","title":"Provider health checks","evidence":"Mock health check test passed."},
+    {"id":"DEV-106","kind":"task","state":"open","severity":"medium","title":"Document local model setup","evidence":"README checklist incomplete."}
+  ]
+}
